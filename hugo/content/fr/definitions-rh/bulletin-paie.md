@@ -3,7 +3,7 @@ title: "Bulletin de paie : définition"
 seoTitle: "Bulletin de paie : définition, mentions obligatoires 2026"
 description: "Bulletin de paie : document mensuel, ce qu'il contient, les mentions obligatoires 2026, le nouveau format simplifié et les sanctions en cas d'erreur."
 date: "2026-04-23T00:00:00+02:00"
-lastmod: "2026-04-23T00:00:00+02:00"
+lastmod: "2026-12-05T00:00:00+01:00"
 image: "/assets/images/definitions/bulletin-paie.jpg"
 imageAlt: "Bulletin de paie sur un écran d'ordinateur"
 classement: false
@@ -36,6 +36,8 @@ jsonldExtra:
 Le bulletin simplifié a regroupé les cotisations par grands risques : santé, accidents du travail, retraite, famille, assurance chômage, et 'autres contributions dues par l'employeur'. Le salarié voit d'un coup d'œil ce qui finance quoi, ce qui était impossible avec l'ancien format à 30 lignes.
 
 Les mentions obligatoires sont fixées par les articles R3243-1 et suivants du Code du travail : identité des parties, période et heures travaillées, salaire brut, nature et montant de chaque cotisation, salaire net à payer, montant net imposable, date de paiement, convention collective applicable, nombre de jours de congés payés acquis et pris. Depuis 2022, le bulletin doit aussi afficher le 'montant net social' qui sert à calculer les aides sociales (APL, prime d'activité).
+
+Pour vérifier qu'un net à payer est cohérent avec le salaire brut inscrit en haut du bulletin, un [calculateur de salaire brut en net](https://net-brut.fr/) refait le calcul avec les taux de cotisations de l'Urssaf et le SMIC en vigueur, en distinguant cadre et non-cadre. Un écart de quelques euros s'explique le plus souvent par la mutuelle d'entreprise ou une prime.
 
 ## Papier ou numérique : les règles
 

@@ -72,3 +72,7 @@ roadmap:
   fichier: roadmap.yaml
   schema: parc
   cadence: "aucune roadmap ni publication automatique : articles publiés à la main (passer par Damien avant)"
+
+controle:
+  domaines:
+    - net-brut.fr   # site perso de Pierre, lien éditorial depuis la définition du bulletin de paie
