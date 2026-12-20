@@ -1,0 +1,4 @@
+{{- /* Entrée du glossaire affichée seulement si la définition est publiée (publishDate passée) : le build quotidien l'ajoute à sa date. */ -}}
+{{- with site.GetPage (.Get "path") -}}
+<a class="def-item" data-name="{{ $.Get "name" }}" href="{{ .RelPermalink }}"><div class="di-name">{{ $.Get "name" }}</div><div class="di-desc">{{ $.Get "desc" }}</div></a>
+{{- end -}}

@@ -67,6 +67,7 @@ Des définitions sharp, sans bla-bla, avec des cas concrets et le cadre légal q
 <a class="def-item" data-name="Communication interne" href="/definitions-rh/communication-interne.html"><div class="di-name">Communication interne</div><div class="di-desc">Ensemble des messages et canaux adressés aux salariés.</div></a>
 <a class="def-item" data-name="Contrat de génération" href="/definitions-rh/contrat-generation.html"><div class="di-name">Contrat de génération</div><div class="di-desc">Ancien dispositif emploi jeune + maintien senior (supprimé en 2017).</div></a>
 <a class="def-item" data-name="Contrat de mission" href="/definitions-rh/contrat-mission.html"><div class="di-name">Contrat de mission</div><div class="di-desc">Le contrat de travail temporaire de l'intérim.</div></a>
+{{< def-item path="/definitions-rh/convention-collective" name="Convention collective" desc="Accord de branche qui adapte le Code du travail : salaires, préavis, congés, primes." >}}
 <a class="def-item" data-name="Culture d'entreprise" href="/definitions-rh/culture-entreprise.html"><div class="di-name">Culture d'entreprise</div><div class="di-desc">Les valeurs, normes et rituels qui font le fonctionnement d'une boîte.</div></a>
 </div>
 </div>
@@ -78,6 +79,7 @@ Des définitions sharp, sans bla-bla, avec des cas concrets et le cadre légal q
 <a class="def-item" data-name="Diagnostic social" href="/definitions-rh/diagnostic-social.html"><div class="di-name">Diagnostic social</div><div class="di-desc">Analyse complète des enjeux sociaux d'une entreprise.</div></a>
 <a class="def-item" data-name="Dialogue social" href="/definitions-rh/dialogue-social.html"><div class="di-name">Dialogue social</div><div class="di-desc">Échanges entre employeur et représentants du personnel.</div></a>
 <a class="def-item" data-name="Discrétion professionnelle" href="/definitions-rh/discretion-professionnelle.html"><div class="di-name">Discrétion professionnelle</div><div class="di-desc">Obligation de ne pas divulguer certaines informations internes.</div></a>
+{{< def-item path="/definitions-rh/drh" name="DRH" desc="Directeur des ressources humaines : rôle, missions et place au comité de direction." >}}
 <a class="def-item" data-name="DSN" href="/definitions-rh/dsn.html"><div class="di-name">DSN</div><div class="di-desc">Déclaration sociale nominative mensuelle, remplace 30+ déclarations.</div></a>
 <a class="def-item" data-name="DUERP" href="/definitions-rh/duerp.html"><div class="di-name">DUERP</div><div class="di-desc">Document unique d'évaluation des risques professionnels, obligatoire.</div></a>
 </div>
@@ -87,6 +89,7 @@ Des définitions sharp, sans bla-bla, avec des cas concrets et le cadre légal q
 <div class="def-list">
 <a class="def-item" data-name="Élections professionnelles" href="/definitions-rh/elections-professionnelles.html"><div class="di-name">Élections professionnelles</div><div class="di-desc">Scrutin qui désigne les représentants du personnel au CSE.</div></a>
 <a class="def-item" data-name="Entretien annuel" href="/definitions-rh/entretien-annuel.html"><div class="di-name">Entretien annuel</div><div class="di-desc">Point individuel de performance entre manager et salarié.</div></a>
+{{< def-item path="/definitions-rh/entretien-professionnel" name="Entretien professionnel" desc="Rendez-vous obligatoire sur l'évolution et la formation du salarié." >}}
 </div>
 </div>
 <div class="letter-block" id="letter-f">
@@ -132,6 +135,7 @@ Des définitions sharp, sans bla-bla, avec des cas concrets et le cadre légal q
 <a class="def-item" data-name="Métiers en tension" href="/definitions-rh/metiers-tension.html"><div class="di-name">Métiers en tension</div><div class="di-desc">Postes où la demande dépasse nettement l'offre de candidats.</div></a>
 <a class="def-item" data-name="Mise à disposition" href="/definitions-rh/mise-disposition.html"><div class="di-name">Mise à disposition</div><div class="di-desc">Prêt temporaire de main-d'œuvre entre deux employeurs.</div></a>
 <a class="def-item" data-name="Mobilité géographique" href="/definitions-rh/mobilite-geographique.html"><div class="di-name">Mobilité géographique</div><div class="di-desc">Changement du lieu de travail dans le cadre du contrat.</div></a>
+{{< def-item path="/definitions-rh/mutuelle-entreprise" name="Mutuelle d'entreprise" desc="Complémentaire santé collective obligatoire, financée au moins pour moitié par l'employeur." >}}
 </div>
 </div>
 <div class="letter-block" id="letter-n">
