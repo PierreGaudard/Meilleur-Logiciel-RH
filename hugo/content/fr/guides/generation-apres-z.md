@@ -3,7 +3,7 @@ title: "Quelle génération vient après la génération Z ?"
 seoTitle: "Quelle génération vient après la génération Z ?"
 description: "La génération qui succède à la Z s'appelle la génération Alpha (2013-2024), suivie par la génération Beta à partir de 2025. Toutes les bornes expliquées."
 date: "2026-05-24T00:00:00+02:00"
-lastmod: "2026-05-24T00:00:00+02:00"
+lastmod: "2026-12-20T00:00:00+01:00"
 image: "/assets/images/blog/generation-apres-z-hero.jpg"
 imageAlt: "Deux enfants de la génération Alpha utilisent une tablette tactile"
 classement: false
@@ -52,7 +52,7 @@ La génération qui vient après la Z s'appelle la génération Alpha. Elle regr
 <tr><td>Génération Beta</td><td>2025 à 2039 (projection)</td><td>0 à 1 an</td><td>IA omniprésente, climat</td></tr>
 </tbody></table></div>
 
-Les bornes varient légèrement selon les sources. Le Pew Research Center retient 1997 comme début de la Z, tandis que d'autres institutions retiennent 1995 ou 1996. Pour la Alpha, McCrindle propose 2010 à 2024 et c'est cette définition qui s'impose dans les médias et les études RH.
+Les bornes varient légèrement selon les sources. Le Pew Research Center retient 1997 comme début de la Z (voir [les années de naissance de la génération Z](/guides/definition-generation-z.html)), tandis que d'autres institutions retiennent 1995 ou 1996. Pour la Alpha, McCrindle propose 2010 à 2024 et c'est cette définition qui s'impose dans les médias et les études RH.
 
 ## Qui sont les enfants Alpha {#qui-sont}
 
@@ -82,7 +82,7 @@ La Alpha bénéficie d'enseignements personnalisés via des plateformes adaptati
 
 ## Après la Alpha, la génération Beta {#beta}
 
-À partir du 1er janvier 2025, la génération Alpha cède la place à la génération Beta selon la nomenclature de McCrindle. Cette nouvelle génération couvre les enfants nés entre 2025 et 2039. Elle vivra dans un monde où l'intelligence artificielle générative sera omniprésente dans l'éducation, le travail et la maison.
+À partir du 1er janvier 2025, la génération Alpha cède la place à la [génération Beta](/guides/generation-beta.html) selon la nomenclature de McCrindle. Cette nouvelle génération couvre les enfants nés entre 2025 et 2039. Elle vivra dans un monde où l'intelligence artificielle générative sera omniprésente dans l'éducation, le travail et la maison.
 
 Les questions de souveraineté numérique, d'éthique algorithmique et de mobilité décarbonée seront au cœur de leur quotidien. Pour les marques et les RH, anticiper la Beta n'est pas un sujet de 2040 mais bien un sujet de 2030, le temps que les premiers Beta atteignent les bancs des écoles primaires.
 
@@ -108,7 +108,7 @@ Côté marketing, la marche est encore plus rapide. Les marques qui visent la Al
 <ul>
 <li><a href="/guides/pourquoi-generation-z.html">Pourquoi parle-t-on autant de la génération Z</a></li>
 <li><a href="/guides/debut-generation-z.html">Quand commence la génération Z</a></li>
-<li><a href="/guides/definition-generation-z.html">Qu'est-ce que la génération Z</a></li>
+<li><a href="/guides/definition-generation-z.html">Génération Z : années de naissance et âge</a></li>
 <li><a href="/guides/travailler-ressources-humaines.html">Travailler dans les RH en 2026</a></li>
 <li><a href="/comparatifs/">Tous les comparatifs logiciels RH</a></li>
 <li><a href="/outils/">Outils RH gratuits</a></li>

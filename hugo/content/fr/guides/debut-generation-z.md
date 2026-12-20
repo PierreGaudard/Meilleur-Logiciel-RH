@@ -3,14 +3,14 @@ title: "Quand commence la génération Z ?"
 seoTitle: "Quand commence la génération Z ?"
 description: "La génération Z commence en 1997 selon le Pew Research Center et se termine en 2012. On vous explique pourquoi les démographes ont retenu cette borne."
 date: "2026-05-24T00:00:00+02:00"
-lastmod: "2026-05-24T00:00:00+02:00"
+lastmod: "2026-12-20T00:00:00+01:00"
 image: "/assets/images/blog/debut-generation-z-hero.jpg"
 imageAlt: "Groupe de jeunes de la génération Z au travail dans un bureau partagé"
 classement: false
 tldr:
   - "La génération Z commence officiellement en 1997 et se termine en 2012"
   - "Cette borne a été fixée par le Pew Research Center en janvier 2019 et fait aujourd'hui consensus"
-  - "Quelques sources retiennent encore 1995 (Élodie Gentina, McCrindle) ou 2010 (INSEE) comme bornes alternatives"
+  - "Quelques sources retiennent encore 1995 (Élodie Gentina, McCrindle) comme borne de départ"
   - "Les marqueurs choisis sont le 11 septembre 2001 et le lancement de l'iPhone en 2007"
   - "Les Z représentent près de 16 millions de personnes en France et dépasseront 30 % des actifs en 2030"
 faq:
@@ -48,12 +48,10 @@ Selon la définition la plus largement partagée aujourd'hui, la génération Z 
 <tr><td>Pew Research Center</td><td>1997</td><td>2012</td><td>Mémoire du 11 septembre, lancement de l'iPhone</td></tr>
 <tr><td>McCrindle Research</td><td>1995</td><td>2009</td><td>Naissance dans un foyer connecté</td></tr>
 <tr><td>Statistique Canada</td><td>1997</td><td>2012</td><td>Convergence Pew</td></tr>
-<tr><td>INSEE (usage courant)</td><td>1997</td><td>2010</td><td>Cohérence européenne</td></tr>
-<tr><td>Bloomberg, McKinsey</td><td>1997</td><td>2012</td><td>Convergence Pew</td></tr>
 <tr><td>Élodie Gentina (FR)</td><td>1995</td><td>2010</td><td>Génération native du web 2.0</td></tr>
 </tbody></table></div>
 
-La fourchette 1997 à 2012 fait aujourd'hui consensus dans la grande majorité des études marketing et RH. Quelques publications continuent à utiliser 1995, ce qui crée une zone grise pour les personnes nées entre 1995 et 1997, parfois rattachées aux millennials selon le contexte.
+La fourchette 1997 à 2012, détaillée avec [l'âge de la génération Z par année de naissance](/guides/definition-generation-z.html), fait aujourd'hui consensus dans la grande majorité des études marketing et RH. Quelques publications continuent à utiliser 1995, ce qui crée une zone grise pour les personnes nées entre 1995 et 1997, parfois rattachées aux millennials selon le contexte.
 
 ## Pourquoi 1997 fait consensus {#pourquoi-1997}
 
@@ -140,7 +138,7 @@ La fidélisation des Z passe par une mesure régulière de l'engagement. Les enq
 <li><a href="/guides/pourquoi-generation-z.html">Pourquoi parle-t-on autant de la génération Z</a></li>
 <li><a href="/guides/generation-apres-z.html">Quelle génération vient après la Z</a></li>
 <li><a href="/guides/generation-avant-z.html">Quelle génération vient avant la Z</a></li>
-<li><a href="/guides/definition-generation-z.html">Qu'est-ce que la génération Z</a></li>
+<li><a href="/guides/definition-generation-z.html">Génération Z : années de naissance et âge</a></li>
 <li><a href="/guides/travailler-ressources-humaines.html">Travailler dans les RH en 2026</a></li>
 <li><a href="/comparatifs/">Tous les comparatifs logiciels RH</a></li>
 </ul>

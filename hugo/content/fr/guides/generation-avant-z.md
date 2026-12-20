@@ -3,7 +3,7 @@ title: "Quelle génération vient avant la génération Z ?"
 seoTitle: "Quelle génération vient avant la génération Z ?"
 description: "Avant la génération Z (1997-2012), il y a la génération Y aussi appelée millennials (1981-1996). Avant eux, la génération X (1965-1980)."
 date: "2026-05-24T00:00:00+02:00"
-lastmod: "2026-05-24T00:00:00+02:00"
+lastmod: "2026-12-20T00:00:00+01:00"
 image: "/assets/images/blog/generation-avant-z-hero.jpg"
 imageAlt: "Collègues de plusieurs générations travaillant ensemble dans un espace créatif"
 classement: false
@@ -41,7 +41,7 @@ css: "guides-debut-generation-z"
 
 La génération avant la Z s'appelle la génération Y, plus connue sous le terme millennials. Elle regroupe les personnes nées entre 1981 et 1996 selon la définition retenue par le <a href="https://www.pewresearch.org/short-reads/2019/01/17/where-millennials-end-and-generation-z-begins/" target="_blank" rel="noopener">Pew Research Center</a>. En 2026, les millennials ont entre 30 et 45 ans. Ils représentent près de 18 millions de personnes en France et environ 25 % de la population française.
 
-Avant les millennials se trouve la génération X (1965 à 1980), elle-même précédée des baby-boomers (1946 à 1964) et de la génération silencieuse (1928 à 1945). La nomenclature alphabétique a été popularisée par le sociologue canadien Douglas Coupland dans son roman *Génération X* publié en 1991.
+Avant les millennials se trouve la [génération X](/guides/generation-x.html) (1965 à 1980), elle-même précédée des baby-boomers (1946 à 1964) et de la génération silencieuse (1928 à 1945). La nomenclature alphabétique a été popularisée par l'écrivain canadien Douglas Coupland dans son roman *Génération X* publié en 1991.
 
 <div class="compare-table-wrap">
 <table class="compare-table">
@@ -112,7 +112,7 @@ Pour les directions RH, gérer cette cohabitation entre boomers en fin de carri�
 <h3>Sur le même sujet</h3>
 <ul>
 <li><a href="/guides/pourquoi-generation-z.html">Pourquoi parle-t-on autant de la génération Z</a></li>
-<li><a href="/guides/definition-generation-z.html">Qu'est-ce que la génération Z</a></li>
+<li><a href="/guides/definition-generation-z.html">Génération Z : années de naissance et âge</a></li>
 <li><a href="/guides/debut-generation-z.html">Quand commence la génération Z</a></li>
 <li><a href="/guides/generation-apres-z.html">Quelle génération vient après la Z</a></li>
 <li><a href="/guides/travailler-ressources-humaines.html">Travailler dans les RH en 2026</a></li>

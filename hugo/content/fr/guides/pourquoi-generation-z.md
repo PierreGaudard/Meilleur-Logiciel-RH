@@ -3,7 +3,7 @@ title: "Pourquoi parle-t-on autant de la génération Z en 2026 ?"
 seoTitle: "Pourquoi parle-t-on autant de la génération Z en 2026 ?"
 description: "Pourquoi la génération Z est partout : valeurs, climat, smartphone, marché du travail. Les vraies raisons de cet emballement, chiffres à l'appui."
 date: "2026-05-24T00:00:00+02:00"
-lastmod: "2026-05-24T00:00:00+02:00"
+lastmod: "2026-12-20T00:00:00+01:00"
 image: "/assets/images/blog/pourquoi-generation-z-hero.jpg"
 imageAlt: "Jeunes membres de la génération Z collaborant dans un espace de travail moderne"
 classement: false
@@ -34,7 +34,7 @@ keywords:
 css: "guides-pourquoi-generation-z"
 ---
 
-**On en parle partout parce que la génération Z (nés entre 1997 et 2012) représente près de 30 % de la population mondiale, qu'elle redessine le travail, la consommation et le climat, et qu'elle utilise les technologies d'une façon que les générations précédentes n'ont jamais connue.**
+**On en parle partout parce que la génération Z ([nés entre 1997 et 2012](/guides/definition-generation-z.html)) représente près de 30 % de la population mondiale, qu'elle redessine le travail, la consommation et le climat, et qu'elle utilise les technologies d'une façon que les générations précédentes n'ont jamais connue.**
 
 ## La génération Z, qui sont-ils exactement ? {#contexte}
 
